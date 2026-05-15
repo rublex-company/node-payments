@@ -1,6 +1,6 @@
 {
   "name": "@rublex/payments",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Node.js SDK for the Rublex Payment Gateway — accept crypto and fiat payments through a single, terminal-scoped API.",
   "keywords": [
     "rublex",
