@@ -77,9 +77,6 @@ class RublexPayments {
    * The `currency_id` MUST come from a prior call to `getSupportedCurrencies()`.
    * The terminal rejects any id it has not enabled with HTTP 422.
    *
-   * The `payerChoice` flag is kept for backwards compatibility and is silently
-   * ignored: the merchant-fixed flow is the only crypto flow exposed today.
-   *
    * @param {{
    *   amount: number,
    *   currency_id: number,
@@ -88,7 +85,7 @@ class RublexPayments {
    *   failed_url?: string,
    * }} data
    */
-  createCryptoInvoice(data, payerChoice = false) {
+  createCryptoInvoice(data) {
     const payload = { callback_url: this.callbackUrl, ...data };
 
     return this._request('pay-request', 'POST', payload);

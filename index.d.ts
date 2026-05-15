@@ -98,7 +98,7 @@ export class RublexPayments {
   // Invoice creation
   crypto(): InvoiceBuilder;
   fiat(): InvoiceBuilder;
-  createCryptoInvoice(data: CryptoInvoiceData, payerChoice?: boolean): Promise<RublexResponse>;
+  createCryptoInvoice(data: CryptoInvoiceData): Promise<RublexResponse>;
   createFiatInvoice(data: FiatInvoiceData, payerChoice?: boolean): Promise<RublexResponse>;
 
   // Terminal & catalog

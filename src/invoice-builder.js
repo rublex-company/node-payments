@@ -109,7 +109,7 @@ class InvoiceBuilder {
     const data = { ...this._data, ...extras };
 
     return this._type === TYPE_CRYPTO
-      ? this._client.createCryptoInvoice(data, this._payerChoice)
+      ? this._client.createCryptoInvoice(data)
       : this._client.createFiatInvoice(data, this._payerChoice);
   }
 }
