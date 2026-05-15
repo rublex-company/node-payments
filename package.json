@@ -1,0 +1,36 @@
+{
+  "name": "@rublex/payments",
+  "version": "1.2.0",
+  "description": "Node.js SDK for the Rublex Payment Gateway — accept crypto and fiat payments through a single, terminal-scoped API.",
+  "keywords": [
+    "rublex",
+    "payments",
+    "crypto",
+    "fiat",
+    "payment-gateway"
+  ],
+  "license": "MIT",
+  "author": "Rublex Team <payments@rublex.io>",
+  "homepage": "https://panel.pay.rublex.io",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rublex-company/node-payments.git"
+  },
+  "bugs": {
+    "url": "https://github.com/rublex-company/node-payments/issues"
+  },
+  "main": "src/index.js",
+  "types": "index.d.ts",
+  "files": [
+    "src/",
+    "index.d.ts",
+    "LICENSE.md",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
