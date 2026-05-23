@@ -38,8 +38,8 @@ The `@rublex/payments` README provided above is your single source of truth.
     takes ONE argument now (`createCryptoInvoice(data)`), no payer-choice flag.
   - Every SDK call resolves with the `{ status, message, data }` envelope —
     handle that centrally (a small wrapper module is fine).
-  - Hosted invoice pages live on https://panel.pay.rublex.io and are baked into
-    the `data.invoice_url` you receive. Redirect customers there as-is.
+  - Hosted invoice pages live on https://p.rublex.io and are baked into the
+    `data.invoice_url` you receive. Redirect customers there as-is.
   - If something I ask for is not in the SDK or the README is silent on it,
     STOP and tell me. Never invent endpoints or response fields.
 
